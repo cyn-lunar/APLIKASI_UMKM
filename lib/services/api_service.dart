@@ -6,7 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 class ApiService {
   // Untuk Android Emulator
-  static const String baseUrl = 'https://localhost:8000';
+  static const String baseUrl = 'http://localhost:8000';
 
   static Future<String?> getToken() async {
     final prefs = await SharedPreferences.getInstance();
